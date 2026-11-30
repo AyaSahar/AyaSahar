@@ -38,5 +38,5 @@ Exploring Computer Vision and Deep Learning while building AI-powered projects a
 
 ### 🤝 Let's Connect
 
-- LinkedIn: [My LinkedIn Profile](YOUR_LINKEDIN_URL)
-- GitHub: [My Repositories](https://github.com/YOUR_GITHUB_USERNAME)
+- LinkedIn: [www.linkedin.com/in/djebbar-sahar-aya-ba3090296)
+
