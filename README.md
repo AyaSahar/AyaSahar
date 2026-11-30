@@ -38,5 +38,5 @@ Exploring Computer Vision and Deep Learning while building AI-powered projects a
 
 ### 🤝 Let's Connect
 
-- LinkedIn: [www.linkedin.com/in/djebbar-sahar-aya-ba3090296)
+- email: saharaya005@gmail.com
 
